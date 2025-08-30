@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Mały Szlak Beskidzki</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background-color: #fafafa;
+      color: #333;
+    }
+
+    /* --- Nagłówek --- */
+    header {
+      background: linear-gradient(90deg, #2e8b57, #66cdaa);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 48px;
+      margin: 0;
+      text-transform: uppercase;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+    }
+
+    header p {
+      font-size: 20px;
+      margin-top: 10px;
+    }
+
+    /* --- Mapa --- */
+    .map-container iframe {
+      width: 100%;
+      height: 600px;
+      border: 0;
+      display: block;
+    }
+
+    /* --- Menu --- */
+    nav {
+      background: #2e8b57;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* --- Sekcje --- */
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    section h2 {
+      color: #2e8b57;
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    section img {
+      max-width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    /* --- Dwa zdjęcia obok siebie --- */
+    .two-images {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      margin: 20px 0;
+      flex-wrap: nowrap;
+    }
+
+    .two-images figure {
+      flex: 0 0 48%;
+      text-align: center;
+      margin: 0;
+    }
+
+    .two-images img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .two-images figcaption {
+      margin-top: 8px;
+      font-size: 14px;
+      color: #555;
+      font-style: italic;
+    }
+
+    /* --- Responsywność: na wąskich ekranach zdjęcia jedno pod drugim --- */
+    @media (max-width: 700px) {
+      .two-images {
+        flex-wrap: wrap;
+      }
+
+      .two-images figure {
+        flex: 0 0 100%;
+      }
+    }
+
+    /* --- Stopka --- */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    /* kontener nagłówka */
+    .header-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    /* tekst w środku */
+    .header-text {
+      text-align: center;
+    }
+
+    /* zdjęcia po bokach */
+    .header-img {
+      width: 120px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .header-img.left {
+      order: -1;
+    }
+
+    .header-img.right {
+      order: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Nagłówek -->
+  <header>
+   <div class="header-container">
+    <img src="Cousins.jpg" alt="Beskidy" class="header-img left">
+    <div class="header-text">
+     <h1>Mały Szlak Beskidzki</h1>
+     <p>Cousins Squad podbija szlak</p>
+    </div>
+    <img src="Squad.jpg" alt="Góry" class="header-img right">
+   </div>
+  </header>
+
+  <!-- Mapa -->
+  <div class="map-container">
+    <iframe src="https://mapa-turystyczna.pl/map/widget/trail/h1l0p1/t8.html" loading="lazy"></iframe>
+  </div>
+
+  <!-- Menu -->
+  <nav>
+    <a href="#dzien1">Dzień 1</a>
+    <a href="#dzien2">Dzień 2</a>
+    <a href="#dzien3">Dzień 3</a>
+    <a href="#dzien4">Dzień 4</a>
+    <a href="#dzien5">Dzień 5</a>
+    <a href="#dzien6">Dzień 6</a>
+    <a href="#dzien7">Dzień 7</a>
+  </nav>
+
+  <!-- Sekcje opisowe -->
+
+  <section id="dzien1">
+    <h2>Dzień 1 – Straconka → Żar</h2>
+    <p>Początek w Bielsku-Białej, koniec na górze Żar (761 m).</p>
+
+  <!-- Mapa -->
+
+ <div class="map-container"> <iframe src="https://mapa-turystyczna.pl/map/widget/route/h1l0p1/348iq.html" height="680" style="width:100%;border:0;" loading="lazy"></iframe> </div>
+   
+<h3>Noclegi</h3>
+    <p>Do noclegów trzeba zejść - ok 15 minut (z powrotem do góry - 30 min).</p>
+    <p>1. Nocleg - Gościniec Żar, 350 zł pokój trzyosobowy ze śniadaniem. <br> Link do strony - <a href="https://goscinieczar.pl/zakwaterowanie/" target="_blank">Gościniec Żar</a>.</p>
+    <p>2. Nocleg - Hostel, łóżka w pokojach wielosobowych, brak możliwości rezerwacji online. <br>
+    Telefon - 731315344. Link do strony - <a href="https://pl.trip.com/hotels/detail/?hotelId=9877607&checkIn=2025-10-01&checkOut=2025-10-02&adult=3&children=0&subStamp=3001547&crn=1&ages=&travelpurpose=0&curr=PLN&hoteluniquekey=&subChannel=&masterhotelid_tracelogid=&NewTaxDescForAmountshowtype0=F&detailFilters=17%7C1%7E17%7E1*80%7C2%7C1%7E80%7E2&hotelType=normal&display=incavg&barcurr=PLN&locale=pl-PL" target="_blank">Noclegi na Górze Żar</a>.</p>
+
+    <h3>Sklepy</h3>
+    <p>Sklepy spożywcze znajdują się w miejscowości Porąbka, więc trzeba zboczyć ze szlaku aby się do nich dostać (2 km, ok 30 min w jedną stronę).</p>
+ 
+    <!-- Dwa zdjęcia obok siebie -->
+    <div class="two-images">
+      <figure>
+        <img src="laka.jpg" alt="Hrobacza Ląka">
+        <figcaption>Hrobacza Ląka</figcaption>
+      </figure>
+      <figure>
+        <img src="gorazar.jpg" alt="Góra Żar">
+        <figcaption>Góra Żar</figcaption>
+      </figure>
+    </div>
+
+  </section>
+
+  <section id="dzien2">
+    <h2>Dzień 2 – Góra Żar → Leskowiec</h2>
+    <p>Trasa przez urokliwe doliny, przejście obok schronisk.</p>
+
+  <!-- Mapa -->
+  <div style="width:100%;overflow:hidden;margin:0 auto;min-width:300px;">
+  <iframe src="https://mapa-turystyczna.pl/map/widget/route/h1l0p1/34p79.html" 
+          height="680" style="width:100%;border:0;" loading="lazy"></iframe>
+  <a href="https://mapa-turystyczna.pl/route/34p79?utm_source=external_web&amp;utm_medium=widget&amp;utm_campaign=route_widget" 
+     target="_blank" rel="noopener" 
+     style="color:#999;padding:7px 0;font-size: 13px;font-family:Roboto,Arial,sans-serif;display: inline-block;">
+     Trasa:  | mapa-turystyczna.pl
+  </a>
+</div>
+
+    <h3>Noclegi</h3>
+    <p>Nocleg w schronisku PTTK Leskowiec, 65 zł za noc + 20 zł pościel. <br>
+     Telefon -  606 743 880 . Link do strony - <a href="https://leskowiec.pttk.pl/index.html" target="_blank">Schronisko PTTK Leskowiec</a>.</p>
+
+    <h3>Sklepy</h3>
+    <p>Brak sklepów spożywczych w pobliżu trasy. Bedą dostępne na następnym odcinku, zaraz po zejściu z Leskowca.</p>
+
+    <!-- Dwa zdjęcia obok siebie -->
+    <div class="two-images">
+      <figure>
+        <img src="leskowiec.jpg" alt="Schronisko PTTK Leskowiec">
+        <figcaption>Schronisko PTTK Leskowiec</figcaption>
+      </figure>
+      <figure>
+        <img src="widok.jpg" alt="Widok z Leskowca">
+        <figcaption>Widok z Leskowca</figcaption>
+      </figure>
+    </div>
+
+  </section>
+
+  <section id="dzien3">
+    <h2>Dzień 3 – Leskowiec → Chełm</h2>
+    <p>Etap przez lasy i widokowe polany. Możliwość noclegu w schroniskach.</p>
+  
+  <!-- Mapa -->
+  <div style="width:100%;overflow:hidden;margin:0 auto;min-width:300px;">
+  <iframe src="https://mapa-turystyczna.pl/map/widget/route/h1l0p1/33sfz.html"
+    height="680" style="width:100%;border:0;" loading="lazy"></iframe>
+  <a href="https://mapa-turystyczna.pl/route/33sfz?utm_source=external_web&amp;utm_medium=widget&amp;utm_campaign=route_widget" 
+  target="_blank" rel="noopener" 
+  style="color:#999;padding:7px 0;font-size: 13px;font-family:Roboto,Arial,sans-serif;display: inline-block;">
+  Trasa:  | mapa-turystyczna.pl</a></div>
+    
+<h3>Noclegi</h3>
+    <p> Nocleg w ośrodku wczasowo - rekolekcyjnym im. Jana Pawła II, cena za noc ze śniadaniem - 120 zł ( bez śniadania 100 zł ). Do noclegu trzeba zejść ( ok 10 min ). <br>
+    <span style="color:red; font-weight:bold;">Nie akceptują kart kredytowych !!!</span> ( można przelewem ). <br>
+    Telefon -  781 423 076 . Link do strony -  <a href="https://zakrzow.caritas.pl/" target="_blank">Ośrodek wczasowo-rekolekcyjny im. Jana Pawła II</a> . </p>
+
+    <h3>Sklepy</h3>
+    <p> Sklepy sporzywcze są dostępne w Krzeszowie i Zembrzycach. Można również zakupić prowiant w hotelu - drożdżówka, bułka, woda, owoc ( 25 zł ) </p>
+
+    <!-- Dwa zdjęcia obok siebie -->
+    <div class="two-images">
+      <figure>
+        <img src="gora.jpg" alt="Gołuszkowa Góra">
+        <figcaption>Gołuszkowa Góra</figcaption>
+      </figure>
+      <figure>
+        <img src="zembrzyce.jpg" alt="Zembrzyce">
+        <figcaption>Zembrzyce</figcaption>
+      </figure>
+    </div>
+
+
+
+</section>
+
+  <section id="dzien4">
+    <h2>Dzień 4 – Chełm → Myślenice </h2>
+    <p>Wejście na Luboń Wielki (1022 m) z piękną panoramą Tatr.</p>
+    
+ <!-- Mapa -->
+  <div style="width:100%;overflow:hidden;margin:0 auto;min-width:300px;">
+  <iframe src="https://mapa-turystyczna.pl/map/widget/route/h1l0p1/34p8c.html" 
+height="680" style="width:100%;border:0;" loading="lazy"></iframe>
+<a href="https://mapa-turystyczna.pl/route/34p8c?utm_source=external_web&amp;utm_medium=widget&amp;utm_campaign=route_widget" target="_blank" rel="noopener" 
+style="color:#999;padding:7px 0;font-size: 13px;font-family:Roboto,Arial,sans-serif;display: inline-block;">
+Trasa:  | mapa-turystyczna.pl</a></div>    
+    
+    <h3>Noclegi</h3>
+    <p> Nocleg w Myślenicach. Moja propozycja to pokoje gościnne "Nad Rabą", ok 250 zł za pokój trzyosobowy. <br>
+    Telefon - 605 557 289  . Link do strony - <a href="http://www.myslenice-pokoje.pl/" target="_blank">Pokoje gościnne "Nad Rabą"</a> . </p>
+
+    <h3>Sklepy</h3>
+    <p> Według Google Maps sklepy spożywcze są dopiero w Myślenicach. Jendak bedzięmy przechodzić obok wsi Palcza, gdzie może coś się znajdzie. </p>
+
+    <!-- Dwa zdjęcia obok siebie -->
+    <div class="two-images">
+      <figure>
+        <img src="babica.jpg" alt="Widok z Babicy">
+        <figcaption>Widok z Babicy</figcaption>
+      </figure>
+      <figure>
+        <img src="myslenice.jpg" alt="Myślenice">
+        <figcaption>Myślenice</figcaption>
+      </figure>
+    </div>
+
+  </section>
+
+  <section id="dzien5">
+    <h2>Dzień 5 – Myślenice → Kudłacze </h2>
+    <p>Schodzimy do Rabki-Zdroju, gdzie można odpocząć i przenocować.</p>
+
+<div style="width:100%;overflow:hidden;margin:0 auto;min-width:300px;">
+<iframe src="https://mapa-turystyczna.pl/map/widget/route/h1l0p1/3nh1l.html" height="680" style="width:100%;border:0;" loading="lazy"></iframe><a href="https://mapa-turystyczna.pl/route/3nh1l?utm_source=external_web&amp;utm_medium=widget&amp;utm_campaign=route_widget" target="_blank" rel="noopener" style="color:#999;padding:7px 0;font-size: 13px;font-family:Roboto,Arial,sans-serif;display: inline-block;">
+Trasa:  | mapa-turystyczna.pl</a></div>
+
+    <h3>Noclegi</h3>
+    <p> Nocleg w schronisku PTTK na Kudłaczach, 70 zł za noc + 30 zł pościel. <br>
+    Telefon - 604 876 110 . Link do strony - <a href="https://kudlacze.pttk.pl/cennik.html" target="_blank">Schronisko PTTK Kudłacze</a> . </p>
+
+    <h3>Sklepy</h3>
+    <p> Sklepy spożywcze dostępne tylko w Myślenicach. </p>
+
+    <!-- Dwa zdjęcia obok siebie -->
+    <div class="two-images">
+      <figure>
+        <img src="schk.jpg" alt="Schronisko PTTK Kudłacze">
+        <figcaption>Schronisko PTTK Kudłacze</figcaption>
+      </figure>
+      <figure>
+        <img src="kudw.jpg" alt="Widok z Kudłaczy">
+        <figcaption>Widok z Kudłaczy</figcaption>
+      </figure>
+    </div>
+
+
+     </section>
+
+  <section id="dzien6">
+    <h2>Dzień 6 – Kudłacze → Kasina Wielka </h2>
+    <p>Na tym odcinku zdobędziemy Lubomir, skąd przy dobrej pogodzie, można wypatrywać wysokie szczyty Tatr! .</p>
+   
+<div style="width:100%;overflow:hidden;margin:0 auto;min-width:300px;">
+<iframe src="https://mapa-turystyczna.pl/map/widget/route/h1l0p1/3443n.html" height="680" style="width:100%;border:0;" loading="lazy"></iframe><a href="https://mapa-turystyczna.pl/route/3443n?utm_source=external_web&amp;utm_medium=widget&amp;utm_campaign=route_widget" target="_blank" rel="noopener" style="color:#999;padding:7px 0;font-size: 13px;font-family:Roboto,Arial,sans-serif;display: inline-block;">
+Trasa:  | mapa-turystyczna.pl</a></div>
+
+    <h3>Noclegi</h3>
+    <p> Nocleg w Kasinie Wielkiej. Moja propozycja to Pokoje "Pod Różą", ok 100 zł od osoby za pokój trzyosobowy. <br>
+    Telefon - 608 538 378 . Link do strony - <a href="https://www.facebook.com/KasinaWielkaPodRoza/?locale=pl_PL" target="_blank">Pod Różą</a> . </p>
+
+    <h3>Sklepy</h3>
+    <p> Sklepy spożywcze dostępne tylko w Kasinie Wielkiej. Na trasie jest bacówka :) ( na Wierzbanowskiej Górze ) </p>
+
+    <!-- Dwa zdjęcia obok siebie -->
+    <div class="two-images">
+      <figure>
+        <img src="kasina.jpg" alt="Kasina Wielka">
+        <figcaption>Kasina Wielka</figcaption>
+      </figure>
+      <figure>
+        <img src="lubomir.jpg" alt="Widok z Lubomira">
+        <figcaption>Widok z Lubomira</figcaption>
+      </figure>
+    </div>
+
+
+ <h3> <span style="color:red; font-weight:bold;"> Uwaga - dzień 5 i 6 można połączyć w jeden </span> </h3> 
+  </section>
+
+ <section id="dzien7">
+    <h2>Dzień 7 – Kasina Wielka → Luboń wielki </h2>
+    <p>Ostatni odcinek szlaku – zdobycie Lubnia i zakończenie wyprawy.</p>
+    
+<div style="width:100%;overflow:hidden;margin:0 auto;min-width:300px;">
+<iframe src="https://mapa-turystyczna.pl/map/widget/route/h1l0p1/34412.html" height="680" style="width:100%;border:0;" loading="lazy"></iframe><a href="https://mapa-turystyczna.pl/route/34412?utm_source=external_web&amp;utm_medium=widget&amp;utm_campaign=route_widget" target="_blank" rel="noopener" style="color:#999;padding:7px 0;font-size: 13px;font-family:Roboto,Arial,sans-serif;display: inline-block;">
+Trasa do: Schronisko PTTK na Luboniu Wielkim | mapa-turystyczna.pl</a></div>
+
+<p> <span style="color:red; font-weight:bold;"> Uwaga - wyprawę można zakończyć 7 dnia schodząc do Rabki-Zdrój </span> </p>
+
+ <h3>Nocleg - opcjonalnie</h3>
+    <p> Nocleg w Schronisku PTTK na Luboniu Wielkim, 50 zł za noc w starym schronisku lub bacówce. <br>
+    Telefon - 608 791 020 . Link do strony - <a href="https://lubon.pttk.pl/" target="_blank">Schronisko PTTK na Luboniu Wielkim</a> . </p>
+
+    <h3>Sklepy</h3>
+    <p> Sklepy spożywcze dostępne w Kasinie Wielkiej i Mszanie Dolnej. </p>
+
+    <!-- Dwa zdjęcia obok siebie -->
+    <div class="two-images">
+      <figure>
+        <img src="lubon.jpg" alt="Luboń Wielki">
+        <figcaption>Luboń Wielki</figcaption>
+      </figure>
+      <figure>
+        <img src="tatry.jpg" alt="Widok z Lubonia Wielkiego na Tatry Wysokie">
+        <figcaption>Widok z Lubonia Wielkiego na Tatry Wysokie</figcaption>
+      </figure>
+    </div>
+
+  </section>
+
+
+  <!-- Stopka -->
+  <footer>
+    © 2025 Cousin Squad - Mały Szlak Beskidzki
+  </footer>
+
+</body>
+</html>
+
